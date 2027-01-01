@@ -93,3 +93,5 @@ Cuatro categorías con modo **Explorar** y modo **Practicar**:
    python -m http.server 8000
    # o
    npx serve .
+
+   O https://sensitive-key-practice.vercel.app/
