@@ -22,7 +22,8 @@ Aplicación web de una sola página (HTML + CSS + JS, sin dependencias ni build)
 - Estadísticas en vivo: aciertos, racha, tiempo medio y notas falladas recurrentes (que reaparecen con más frecuencia).
 - **Estadísticas persistentes** en `localStorage` + botón para borrarlas.
 - Tolerancia de octava configurable (MIDI exige octava o no).
-
+- 
+https://sensitive-key-practice.vercel.app/
 ### 🔑 Armaduras y tonalidades
 - Las **15 armaduras** (de 7 bemoles a 7 sostenidos).
 - **Cada tonalidad se presenta en sus dos formas: mayor y su relativa menor.**
@@ -93,5 +94,3 @@ Cuatro categorías con modo **Explorar** y modo **Practicar**:
    python -m http.server 8000
    # o
    npx serve .
-
-   O https://sensitive-key-practice.vercel.app/
